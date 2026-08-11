@@ -1,0 +1,11 @@
+{
+  "name": "functions",
+  "description": "Cash Pie chat backend — proxies requests to the Anthropic API",
+  "engines": { "node": "20" },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-functions": "^5.0.1",
+    "firebase-admin": "^12.5.0"
+  },
+  "private": true
+}
